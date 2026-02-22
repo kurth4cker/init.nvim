@@ -3,7 +3,7 @@ vim.g.mapleader = ' '
 require('mini.comment').setup()
 require("ef-themes").setup({
     light = "ef-spring", -- Ef-theme to select for light backgrounds
-    dark = "ef-bio", -- Ef-theme to select for dark backgrounds
+    dark = "ef-dark", -- Ef-theme to select for dark backgrounds
     transparent = false,
     styles = {
         -- Set specific styles for specific highlight groups
