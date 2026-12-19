@@ -1,0 +1,4 @@
+My neovim config. I'm trying to keep it simple but I'm still using some extra
+functionality from plugins. Like mini.nvim[1]'s mini.pick and mini.pairs.
+
+1: https://nvim-mini.org/mini.nvim/index.html
