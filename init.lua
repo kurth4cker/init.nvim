@@ -1,6 +1,5 @@
 vim.g.mapleader = ' '
 
--- require('mini.comment').setup()
 vim.cmd.colorscheme("alabaster")
 
 vim.opt.number = true
